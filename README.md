@@ -1,6 +1,6 @@
 # GretitaMiLove
 
-Proyecto realizado con React y Vite sobre carlinos o pugs. La aplicacion muestra una lista de perros, una pagina de detalle dinamica para cada uno, un formulario para anadir nuevos datos y una imagen obtenida desde una API publica.
+Proyecto realizado con React y Vite sobre carlinos o pugs. La aplicacion muestra una lista de perros, una pagina de detalle dinamica para cada uno, un formulario para añadir nuevos datos y una imagen obtenida desde una API publica.
 
 ## Tecnologias usadas
 
